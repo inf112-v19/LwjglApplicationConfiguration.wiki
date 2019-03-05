@@ -1,4 +1,5 @@
 Welcome to the LwjglApplicationConfiguration wiki!
+* [Gui](https://github.com/inf112-v19/LwjglApplicationConfiguration/wiki/Gui/)
 
 
 Music from: 

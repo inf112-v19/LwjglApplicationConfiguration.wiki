@@ -4,14 +4,6 @@ Welcome to the **LwjglApplicationConfiguration** wiki!
 ### [About us](#About-us)
 ### [Appreciation Page](#Appreciation-Page)
 
-# Appreciation Page
-Music from:
-
-https://opengameart.org/content/generic-8-bit-jrpg-soundtrack Thanks to user **t4ngr4m**!
-
-Sound effects:
-
-https://opengameart.org/content/laser-shot Thanks to user **Gumichan01**!
 
 # About us
 The group consist of five people, all of whom have different backgrounds and different skills.
@@ -22,3 +14,13 @@ Our members:
 - Simen André Lien
 - Gunnar Kleiven
 - William Ye
+
+
+# Appreciation Page
+Music from:
+
+https://opengameart.org/content/generic-8-bit-jrpg-soundtrack Thanks to user **t4ngr4m**!
+
+Sound effects:
+
+https://opengameart.org/content/laser-shot Thanks to user **Gumichan01**!

@@ -1,7 +1,6 @@
-# LwjglApplicationConfiguration 
 The group consist of five people, all of whom have different backgrounds and different skills.
 
-## The members
+# Our members
 
 ###  Christian Hein
 Teamlead. 

@@ -1,5 +1,5 @@
 Welcome to the LwjglApplicationConfiguration wiki!
-### [About us](#About-Us)
+### [About Us](#About-Us)
 ### [Appreciation Page](#Appreciation-Page)
 
 # Appreciation Page
@@ -9,9 +9,9 @@ https://opengameart.org/content/generic-8-bit-jrpg-soundtrack Thanks to user t4n
 
 Sound effects:
 
-https://opengameart.org/content/laser-shot Thanks tu user Gumichan01!
+https://opengameart.org/content/laser-shot Thanks to user Gumichan01!
 
-# About us
+# About Us
 The group consist of five people, all of whom have different backgrounds and different skills.
 
 Our members:

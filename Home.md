@@ -1,5 +1,5 @@
 Welcome to the LwjglApplicationConfiguration wiki!
-### [About Us](#About-Us)
+### [About us](#About-us)
 ### [Appreciation Page](#Appreciation-Page)
 
 # Appreciation Page
@@ -11,7 +11,7 @@ Sound effects:
 
 https://opengameart.org/content/laser-shot Thanks to user Gumichan01!
 
-# About Us
+# About us
 The group consist of five people, all of whom have different backgrounds and different skills.
 
 Our members:

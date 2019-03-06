@@ -14,13 +14,9 @@ https://opengameart.org/content/laser-shot Thanks tu user Gumichan01!
 # About us
 The group consist of five people, all of whom have different backgrounds and different skills.
 
-Our members
-Christian Hein
-Teamlead.
-
-Morten Bergmann
-Customer Contact.
-
-Simen André Lien
-Gunnar Kleiven
-William Ye
+Our members:
+- Christian Hein - Teamlead
+- Morten Bergmann - Customer Contact
+- Simen André Lien
+- Gunnar Kleiven
+- William Ye

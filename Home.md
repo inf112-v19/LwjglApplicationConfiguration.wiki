@@ -1,6 +1,5 @@
 Welcome to the LwjglApplicationConfiguration wiki!
-### [About us](https://github.com/inf112-v19/LwjglApplicationConfiguration/wiki/About-us)
-### [GUI](https://github.com/inf112-v19/LwjglApplicationConfiguration/wiki/Gui/)
+### [About us](#About-Us)
 ### [Appreciation Page](#Appreciation-Page)
 
 # Appreciation Page

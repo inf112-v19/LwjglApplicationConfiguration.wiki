@@ -1,8 +1,8 @@
 Welcome to the **LwjglApplicationConfiguration** wiki!
 
 Table of Contents
-[About us](#About-us)
-[Appreciation Page](#Appreciation-Page)
+* [About us](#About-us)
+* [Appreciation Page](#Appreciation-Page)
 
 
 # About us

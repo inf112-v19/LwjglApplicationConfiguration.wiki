@@ -1,6 +1,6 @@
 Welcome to the **LwjglApplicationConfiguration** wiki!
 
-Table of Contents
+### Table of Contents
 * [About us](#About-us)
 * [Appreciation Page](#Appreciation-Page)
 

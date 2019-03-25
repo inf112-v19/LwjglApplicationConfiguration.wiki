@@ -5,6 +5,8 @@ Welcome to the **LwjglApplicationConfiguration** wiki!
 * [Appreciation Page](#Appreciation-Page)
 
 
+
+
 # About us
 The group consist of five people, all of whom have different backgrounds and different skills.
 

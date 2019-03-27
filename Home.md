@@ -11,7 +11,7 @@ Welcome to the **LwjglApplicationConfiguration** wiki!
 The group consist of five people, all of whom have different backgrounds and different skills.
 
 Our members:
-- Christian Hein - Teamlead
+- Christian Hein - Team Lead
 - Morten Bergmann - Customer Contact
 - William Ye - Chief Tester
 - Gunnar Kleiven

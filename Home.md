@@ -13,9 +13,10 @@ The group consist of five people, all of whom have different backgrounds and dif
 Our members:
 - Christian Hein - Teamlead
 - Morten Bergmann - Customer Contact
+- William Ye - Chief Tester
 - Gunnar Kleiven
 - Simen André Lien
-- William Ye
+
 
 
 # Appreciation Page
